@@ -3,17 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>body { background: #777; }</style>
+    <title>Alex Da Gr8</title>
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
-    <h1>Somethings differnt bru</h1>
-    <h2>Click these please?</h2>
-    <a href="./my-vue-site/dist">My site</a>
-    <a href="./curvy-path/">Curvy Path</a>
-    <a href="./pace-calculator/">Pace Calculator</a>
-    <a href="./fun-with-lines/">Fun with lines</a>
+    <h1>Welcome, to the wondeful mind of Alexander Hinton.</h1>
+    <h2>Perhaps enjoy clicking through some links and expore what he's created.</h2>
+    <nav>
+      <a href="./curvy-path/" target="project-frame">Curvy Path</a>
+      <a href="./pace-calculator/" target="project-frame">Pace Calculator</a>
+      <a href="./fun-with-lines/" target="project-frame">Fun with lines</a>
+      <a href="./d3-projects/delauney-path-finding/" target="project-frame">Delauney Path Finding</a>
+      <a href="./basic-spa/" target="project-frame">Basic Spa</a>
+    </nav>
 
-    <script src="./svg-scrtip.js"></script>
+    <iframe
+      name="project-frame"
+      title="Selected project"
+      src=""
+      style="width: 100%; height: 80vh; border: 0;"
+    ></iframe>
+
+    <script>
+      const links = document.querySelectorAll('a');
+
+      for (const link of links) {
+        link.addEventListener('click', (e) => {
+          links.forEach(l => l.classList.remove('active'));
+
+          e.target.classList.toggle('active');
+        });
+      }
+    </script>
 </body>
 </html>

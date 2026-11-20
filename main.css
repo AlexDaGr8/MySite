@@ -1,0 +1,53 @@
+:root {
+  /* CSS HSL */
+  --color-red: hsla(355, 71%, 51%, 1);
+  --color-dark-blue: hsla(228, 38%, 26%, 1);
+  --color-light-yellow: hsla(40, 90%, 72%, 1);
+  --color-yellow: hsla(40, 90%, 51%, 1);
+  --color-white: hsla(142, 100%, 98%, 1);
+  --color-green: hsla(165, 32%, 41%, 1);
+  --color-black: hsla(337, 32%, 8%, 1);
+  --bg-color: var(--color-black);
+  --text-color: var(--color-white);
+}
+body { 
+  background: var(--bg-color);
+  color: var(--text-color);
+  width: 80vw;
+  margin-inline: auto;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  padding: 1rem 1.25rem;
+  border-radius: 0.25rem;
+  text-transform: capitalize;
+  transition: all 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: var(--color-dark-blue);
+  text-decoration: underline;
+}
+
+nav a.active {
+  background: var(--color-light-yellow);
+  color: var(--color-dark-blue);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;
+}
+
+footer {
+  font-size: x-large;
+}
