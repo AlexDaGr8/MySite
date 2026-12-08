@@ -17,6 +17,38 @@ body {
   margin-inline: auto;
 }
 
+/* fonts */
+.quantico-regular {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.quantico-bold {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.quantico-regular-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.quantico-bold-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.electrolize-regular {
+  font-family: "Electrolize", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* nav */
 nav {
   display: flex;
   gap: 1rem;
@@ -44,8 +76,52 @@ nav a.active {
   color: var(--color-dark-blue);
 }
 
+nav section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+nav h2 {
+  flex-basis: 100%;
+}
+
+.project-dropdown {
+  position: relative;
+}
+
+.project-dropdown summary {
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  border-radius: 0.25rem;
+}
+
+.project-dropdown summary:hover,
+.project-dropdown summary:focus-visible {
+  background: var(--color-dark-blue);
+  text-decoration: underline;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: max-content;
+  padding: 0.5rem;
+  background: var(--color-black);
+  border: 1px solid var(--color-dark-blue);
+}
+
 h1, h2, h3, h4, h5, h6 {
   text-align: center;
+}
+
+iframe {
+  background-color: #fff;
 }
 
 footer {

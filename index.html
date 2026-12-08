@@ -5,22 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alex Da Gr8</title>
     <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <h1>Welcome, to the wondeful mind of Alexander Hinton.</h1>
+<body class="electrolize-regular">
+    <h1>Welcome, to the wondeful mind of <span class="quantico-bold">Alexander Hinton</span>.</h1>
     <h2>Perhaps enjoy clicking through some links and expore what he's created.</h2>
-    <nav>
-      <a href="./curvy-path/" target="project-frame">Curvy Path</a>
-      <a href="./pace-calculator/" target="project-frame">Pace Calculator</a>
-      <a href="./fun-with-lines/" target="project-frame">Fun with lines</a>
-      <a href="./d3-projects/delauney-path-finding/" target="project-frame">Delauney Path Finding</a>
-      <a href="./basic-spa/" target="project-frame">Basic Spa</a>
+    <nav aria-label="Projects">
+        <a href="./curvy-path/" target="project-frame" class="active">Curvy Path</a>
+        <a href="./fun-with-lines/" target="project-frame">Fun with Lines</a>
+        <a href="./d3-projects/delauney-path-finding/" target="project-frame">Delauney Path Finding</a>
+        <a href="./basic-spa/" target="project-frame">Basic SPA</a>
+        <details class="project-dropdown">
+          <summary>External projects</summary>
+          <div class="dropdown-menu">
+            <a href="./pace-calculator/" target="_self">Pace Calculator</a>
+            <a href="./putt-tracker" target="_self">Putt Tracker</a>
+          </div>
+        </details>
     </nav>
 
     <iframe
       name="project-frame"
       title="Selected project"
-      src=""
+      src="./curvy-path/"
       style="width: 100%; height: 80vh; border: 0;"
     ></iframe>
 
